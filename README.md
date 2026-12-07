@@ -19,6 +19,7 @@
   <img src="assets/raytracer_render.png" alt="Ray tracer final render: a metal and a matte sphere lit by a point light" width="49%" />
   <img src="assets/raytracer_ascii_preview.png" alt="Ray tracer ASCII preview of the same scene" width="49%" />
 </p>
+
 - **MPI ring exchange** *(private, coursework)* — blocking vs non-blocking neighbor exchange in MPI, measured and modeled on a Slurm cluster.
 
 ### Connect with me
