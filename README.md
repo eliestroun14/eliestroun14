@@ -16,7 +16,7 @@
 - **Ray tracer** *(private, school project)* — C++ ray tracer with multithreaded rendering, BVH space partitioning, `.obj` mesh loading, plugin-loaded primitives and matte / metal / glass materials. Before the full render, it prints a quick ASCII preview in the terminal so you can abort a bad scene early.
 
 <p align="center">
-  <img src="assets/raytracer_render.png" alt="Ray tracer final render: metal, glass and matte spheres" width="49%" />
+  <img src="assets/raytracer_render.png" alt="Ray tracer final render: a metal and a matte sphere lit by a point light" width="49%" />
   <img src="assets/raytracer_ascii_preview.png" alt="Ray tracer ASCII preview of the same scene" width="49%" />
 </p>
 - **MPI ring exchange** *(private, coursework)* — blocking vs non-blocking neighbor exchange in MPI, measured and modeled on a Slurm cluster.
