@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Elie Stroun</h1>
 <h3 align="center">4th-year student at Epitech · currently on exchange at CUHK-Shenzhen 🇨🇳</h3>
+<p align="center">🌐 <a href="https://eliestroun14.github.io/en/"><b>Portfolio: eliestroun14.github.io</b></a></p>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=eliestroun14&label=Profile%20views&color=0e75b6&style=flat" alt="eliestroun14" /> </p>
 
@@ -32,4 +33,4 @@
 
 ### Connect with me
 
-<a href="https://www.linkedin.com/in/elie-stroun/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://eliestroun14.github.io/en/" target="blank"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/elie-stroun/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
